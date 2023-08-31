@@ -11,7 +11,11 @@
 
 ### Add vision tools to capture diagrams, tables, code
 
-- Goal: embed the transcripts of each class in a query tool, so you can explore the lecture:
+### Goal: embed the transcripts of each class in a query tool
+- explore the lecture interactively
+- generate extrapolations of lecture material
+- explore sources of lecture assertions
+- link to other UCB curriculum, lectures, courses
 
 - generate synopses,
 - generate questions and answers based on lecture content.
